@@ -16,7 +16,7 @@ window.WEDDING = {
     father: 'Lê Văn Quân',                  // Tên bố (đã có sẵn chữ "Ông" phía trước)
     mother: 'Nguyễn Thị Lương',             // Tên mẹ (đã có sẵn chữ "Bà" phía trước)
     address: 'Xã Đại Đồng, tỉnh Hưng Yên',
-    bio: 'Điềm đạm, chân thành và luôn giữ lời. Không nói nhiều về yêu thương, nhưng là người lặng lẽ che chở, vững vàng như một bến đỗ bình yên.',
+    bio: 'Ít lời mà nhiều quan tâm, như một khoảng lặng bình yên giữa phố đông. Bên anh, bộn bề hóa nhẹ nhàng, điều giản dị cũng thành ý nghĩa.',
   },
 
   /* ---------- CÔ DÂU ---------- */
@@ -27,7 +27,7 @@ window.WEDDING = {
     father: 'Vũ Văn Chiến',
     mother: 'Nguyễn Thị Xuyên',
     address: 'Xã Tiên Tiến, tỉnh Hưng Yên',
-    bio: 'Dịu dàng, tinh tế và giàu yêu thương. Luôn mang theo nụ cười ấm áp, biết vun vén những điều nhỏ bé để ngày thường cũng hóa đáng nhớ.',
+    bio: 'Mang nét dịu dàng của nắng sớm và sự tinh tế của những điều không cần nói ra. Cô tin hạnh phúc là được thương nhau trong từng điều nhỏ bé.',
   },
 
   monogram: ['L', 'Y'],                  // 2 chữ cái viết tắt hiện ở logo/màn mở thiệp
@@ -50,14 +50,16 @@ window.WEDDING = {
      ⚠️ Tên file phân biệt HOA/thường khi đưa lên mạng (.JPG khác .jpg). */
   heroSlides: [
     // position: phần ảnh được giữ lại khi ảnh dọc hiện trên màn hình ngang (máy tính). '50% 70%' = ưu tiên phía dưới
+    { src: 'images/slide/slide6.jpg', position: '50% 52%' },
+    { src: 'images/slide/slide5.jpg', position: '50% 68%' },
+    { src: 'images/slide/slide4.jpg', position: '50% 62%' },
+    { src: 'images/slide/slide8.jpg', position: '50% 32%' },
+    { src: 'images/slide/slide10.jpg', position: '50% 72%' },
+    { src: 'images/slide/slide9.jpg', position: '50% 20%' },
+    { src: 'images/slide/slide3.jpg', position: '50% 68%' },
+    { src: 'images/slide/slide7.jpg', position: '50% 66%' },
     { src: 'images/slide/slide1.jpg', position: '50% 72%' },
     { src: 'images/slide/slide2.jpg', position: '50% 78%' },
-    { src: 'images/slide/slide3.jpg', position: '50% 68%' },
-    { src: 'images/slide/slide4.jpg', position: '50% 62%' },
-    { src: 'images/slide/slide5.jpg', position: '50% 68%' },
-    { src: 'images/slide/slide6.jpg', position: '50% 52%' },
-    { src: 'images/slide/slide7.jpg', position: '50% 66%' },
-    { src: 'images/slide/slide8.jpg', position: '50% 32%' },
   ],
   heroMode: 'marquee',    // 'slide'   = từng ảnh toàn màn hình trượt ngang, lặp vô tận
                           // 'marquee' = dải nhiều ảnh trôi ngang liên tục không dừng
