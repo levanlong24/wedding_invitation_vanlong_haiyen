@@ -51,11 +51,11 @@ window.WEDDING = {
   heroSlides: [
     // position: phần ảnh được giữ lại khi ảnh dọc hiện trên màn hình ngang (máy tính). '50% 70%' = ưu tiên phía dưới
     { src: 'images/slide/slide6.jpg', position: '50% 52%' },
+    { src: 'images/slide/slide9.jpg', position: '50% 20%' },
     { src: 'images/slide/slide5.jpg', position: '50% 68%' },
     { src: 'images/slide/slide4.jpg', position: '50% 62%' },
     { src: 'images/slide/slide8.jpg', position: '50% 32%' },
-    { src: 'images/slide/slide10.jpg', position: '50% 72%' },
-    { src: 'images/slide/slide9.jpg', position: '50% 20%' },
+    { src: 'images/slide/slide10.jpg', position: '50% 57%' },
     { src: 'images/slide/slide3.jpg', position: '50% 68%' },
     { src: 'images/slide/slide7.jpg', position: '50% 66%' },
     { src: 'images/slide/slide1.jpg', position: '50% 72%' },
